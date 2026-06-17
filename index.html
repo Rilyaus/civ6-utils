@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>문명6 도시별 특수지구 모니터링</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>도시별 특수지구 모니터링</h1>
+    <p class="subtitle">각 도시에 어떤 전문 지구가 건설됐는지 체크하세요. 셀을 클릭하면 토글됩니다.</p>
+  </header>
+
+  <section class="progress-panel">
+    <h2>해금한 전문지구 <span class="hint">(체크 = 해금. 할인 계산에 사용)</span></h2>
+    <div id="unlocked-checks" class="unlocked-checks"></div>
+    <p id="discount-summary" class="discount-summary"></p>
+  </section>
+
+  <section class="toolbar">
+    <form id="add-city-form">
+      <input id="city-name" type="text" placeholder="도시 이름" autocomplete="off" maxlength="20">
+      <button type="submit">+ 도시 추가</button>
+    </form>
+  </section>
+
+  <main>
+    <div class="table-wrap">
+      <table id="matrix">
+        <thead></thead>
+        <tbody></tbody>
+        <tfoot></tfoot>
+      </table>
+    </div>
+    <p id="empty-msg" class="empty-msg">아직 도시가 없습니다. 위에서 도시를 추가하세요.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
